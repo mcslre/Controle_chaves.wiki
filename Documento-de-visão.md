@@ -24,4 +24,3 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 | Cujo impacto é | atrasar a aula, não ter limpeza dos ambientes, não saber com quem está a chave, trocas de fechadura. |
 | Uma boa solução seria | uma aplicação web/mobile   para cadastro das chaves e dos responsáveis. |
 
-##2.3
