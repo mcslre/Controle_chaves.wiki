@@ -1,0 +1,11 @@
+# 1 Indrodução
+## 1.1 Propósito
+Este documento possui como propósito suprir a necessidade sobre o controle de chaves do Instituto Federal Campus Angical, com o apoio do professor Mike Araújo.
+## 1.2 Escopo 
+Este projeto tem como finalidade mostrar como é feito o controle de chaves da escola e qual é a função de cada responsável, gerenciando a entrega e posse das chaves dos setores da escola.
+
+A direção busca uma solução em software para substituir a forma manual de identificação da entrega e posse das chaves aos seus servidores e alunos.
+
+Software, a ser implementado, deve permitir identificar o servidor e/ou aluno de posse da chave, a sim como quando (data e hora) esta for entregue e devolvida. A solução não implementa a reserva de espaços da escola.
+# 1.3 Visão Geral
+Este documento descreve os detalhes sobre as características do software do controle de chaves, especificando os problemas que estimularam a criação dessa solução em software. O documento é dividido da seguinte maneira: inicialmente é especificado qual problema motivou o desenvolvimento da solução, em seguida as partes interessadas são descritas, e por fim todos os recursos, restrições e requisitos do produto são apresentados.
