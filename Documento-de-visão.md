@@ -17,8 +17,11 @@ A forma como se dá o controle das chaves não se adequa às necessidades das co
 Nosso projeto visa solucionar este problema por meio da informatização do sistema de identificação dos alunos e notificar quem está com a posse das chaves.
 
 ## 2.2 Instrução do Problema
-O problema seria = dificuldade de monitorar/controlar entregas das chaves de setores.
-Quem afeta = servidores e alunos.
-Cujo impacto é: atrasar a aula, não ter limpeza dos ambientes, não saber com quem está a chave, trocas de fechadura.
-Uma boa solução seria = uma aplicação web/mobile   para cadastro das chaves e dos responsáveis.
+| Problema | Dificuldade |
+| ------------- | ------------- |
+| O problema seria | dificuldade de monitorar/controlar entregas das chaves de setores. |
+| Quem afeta | servidores e alunos. |
+| Cujo impacto é | atrasar a aula, não ter limpeza dos ambientes, não saber com quem está a chave, trocas de fechadura. |
+| Uma boa solução seria | uma aplicação web/mobile   para cadastro das chaves e dos responsáveis. |
 
+##2.3
