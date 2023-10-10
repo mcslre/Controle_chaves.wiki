@@ -1,5 +1,5 @@
-| Nome  |Responsabilidade |E-mail |Github
-| ------------- | ------------- | -------------| -------------
+| Nome  |Responsabilidade |
+| ------------- | ------------- |
 | Vigilante  | Eu como vigilante, desejo |
 | Professor |
 | Aluno |
