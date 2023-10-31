@@ -7,6 +7,7 @@ Este projeto tem como finalidade suprir a necessidade de controle e gerenciament
 
 https://drive.google.com/file/d/11Gw7nWuY4FrSollXx9NDh8NKCdqc6Bt4/view?usp=sharing
 ## 2.1 Atores de Casos de Uso
+![image](https://github.com/mcslre/Controle_chaves/assets/146750051/426e21e4-f205-4922-9e10-405f44dcc1b4)
 
 ## 2.2 Descrições de Casos de Uso
 
