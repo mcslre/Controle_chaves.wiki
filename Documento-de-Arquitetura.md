@@ -5,7 +5,7 @@ Este projeto tem como finalidade suprir a necessidade de controle e gerenciament
 
 # 2. Visão dos Casos de Uso
 
-(https://drive.google.com/file/d/11Gw7nWuY4FrSollXx9NDh8NKCdqc6Bt4/view?usp=sharing)
+https://drive.google.com/file/d/11Gw7nWuY4FrSollXx9NDh8NKCdqc6Bt4/view?usp=sharing
 ## 2.1 Atores de Casos de Uso
 
 ## 2.2 Descrições de Casos de Uso
