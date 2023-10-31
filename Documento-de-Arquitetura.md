@@ -12,4 +12,4 @@ Este projeto tem como finalidade suprir a necessidade de controle e gerenciament
 
 # 3. Visão Lógica
 ## 3.1 Classe
-![image](https://github.com/mcslre/Controle_chaves/assets/146750051/426e21e4-f205-4922-9e10-405f44dcc1b4)
+![image](https://github.com/mcslre/Controle_chaves/assets/146750051/b3a5267d-6fb3-41b3-97a8-bc22cac4ed46)
