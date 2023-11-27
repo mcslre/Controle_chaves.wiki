@@ -15,12 +15,6 @@ Este projeto tem como finalidade suprir a necessidade de controle e gerenciament
 | Aluno | Entra no sistema e solicita a chave através de uma permissão |
 | Coordenador | O coordenador cede a autorização da chave juntamente com o cadastro de novas chaves|
 
-
-# Diagrama
-
-![image](https://github.com/mcslre/Controle_chaves/assets/146750051/afd1902d-aa5b-4e3a-8627-8b6a5a0de359)
-
-
 ## 2.2 Descrições de Casos de Uso
 | Ator | Descrição |
 | ------------- | ------------- |
@@ -29,6 +23,10 @@ Este projeto tem como finalidade suprir a necessidade de controle e gerenciament
 | Aluno | |
 | Coordenador | |
 | Usuário | |
+
+# Diagrama
+
+![image](https://github.com/mcslre/Controle_chaves/assets/146750051/afd1902d-aa5b-4e3a-8627-8b6a5a0de359)
 
 
 # 3. Visão Lógica
