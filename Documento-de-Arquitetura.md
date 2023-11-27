@@ -10,18 +10,18 @@ Este projeto tem como finalidade suprir a necessidade de controle e gerenciament
 
 | Ator | Descrição |
 | ------------- | ------------- |
-| Vigilante  | Autoriza a chave |
-| Professor | Irá realizar o pedido da chave e poderá ceder uma autorização para os alunos poderem pegar a chave sob sua responsabilidade |
-| Aluno | Entra no sistema e solicita a chave através de uma permissão |
-| Coordenador | O coordenador cede a autorização da chave juntamente com o cadastro de novas chaves|
+| Vigilante  | Autoriza a chave. |
+| Professor | Irá realizar o pedido da chave e poderá ceder uma autorização para os alunos poderem pegar a chave sob sua responsabilidade. |
+| Aluno | Entra no sistema e solicita a chave através de uma permissão. |
+| Coordenador | O coordenador cede a autorização da chave juntamente com o cadastro de novas chaves.|
 
 ## 2.2 Descrições de Casos de Uso
 | Ator | Descrição |
 | ------------- | ------------- |
-| Vigilante  | Notifica entregas atrasadas e cadastra posse das chaves |
-| Professor | Solicita a chave e autoriza os alunos |
-| Aluno | Requisita autorização |
-| Coordenador | Autoriza a chave para todos |
+| Vigilante  | Notifica entregas atrasadas e cadastra posse das chaves. |
+| Professor | Solicita a chave e autoriza os alunos. |
+| Aluno | Requisita autorização. |
+| Coordenador | Autoriza a chave para todos. |
 
 
 # Diagrama
