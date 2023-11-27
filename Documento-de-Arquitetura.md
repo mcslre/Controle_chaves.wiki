@@ -10,11 +10,11 @@ Este projeto tem como finalidade suprir a necessidade de controle e gerenciament
 
 | Ator | Descrição |
 | ------------- | ------------- |
-| Vigilante  | Eu como vigilante, desejo que fossem devolvidas as chave corretamente. |
-| Professor | Eu como professor, desejo que avisassem o momento de devolver as chaves.|
-| Aluno | Eu como aluno, desejo que tenha um controle das chaves para que os laboratórios estejam abertos na hora correta. |
-| Coordenador | Eu como coordenador, desejo alguém para ficar responsável pelo controle de chaves para não ocorrer problemas. |
-| Usuário | Eu como usuário, desejo encontrar o responsável de maneira fácil. |
+| Vigilante  |  |
+| Professor |  |
+| Aluno | |
+| Coordenador | |
+| Usuário | |
 
 # Diagrama
 
@@ -22,6 +22,14 @@ Este projeto tem como finalidade suprir a necessidade de controle e gerenciament
 
 
 ## 2.2 Descrições de Casos de Uso
+| Ator | Descrição |
+| ------------- | ------------- |
+| Vigilante  |  |
+| Professor |  |
+| Aluno | |
+| Coordenador | |
+| Usuário | |
+
 
 # 3. Visão Lógica
 ## 3.1 Classe
