@@ -10,7 +10,7 @@ Este projeto tem como finalidade suprir a necessidade de controle e gerenciament
 
 | Ator | Descrição |
 | ------------- | ------------- |
-| Vigilante  |  |
+| Vigilante  | Autoriza a chave |
 | Professor |  |
 | Aluno | |
 | Coordenador | |
