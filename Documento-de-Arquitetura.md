@@ -4,7 +4,7 @@ Este projeto tem como finalidade suprir a necessidade de controle e gerenciament
 ## 1.2 Escopo
 
 # 2. Visão dos Casos de Uso
-![image](https://github.com/mcslre/Controle_chaves/assets/146750051/1337839f-ac4a-4f5b-a6af-b8f6d60ef01a)# 
+![image](https://github.com/mcslre/Controle_chaves/assets/146750051/1337839f-ac4a-4f5b-a6af-b8f6d60ef01a) 
 
 | Ator | Descrição |
 | ------------- | ------------- |
