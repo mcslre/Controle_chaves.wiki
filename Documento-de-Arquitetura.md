@@ -4,8 +4,7 @@ Este projeto tem como finalidade suprir a necessidade de controle e gerenciament
 ## 1.2 Escopo
 
 # 2. Visão dos Casos de Uso
-![image](https://drive.google.com/file/d/1Uic9vHv0bKpY5Mv3N_-aVqAbn3qdpkVg/view?usp=sharing)
-## 2.1 Atores de Casos de Uso
+![image](https://github.com/mcslre/Controle_chaves/assets/146750051/fc809f1b-6751-4c1d-af0e-2e4250076110)## 2.1 Atores de Casos de Uso
 
 
 ## 2.2 Descrições de Casos de Uso
