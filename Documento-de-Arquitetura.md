@@ -6,6 +6,8 @@ Este projeto tem como finalidade suprir a necessidade de controle e gerenciament
 # 2. Visão dos Casos de Uso
 ![image](https://github.com/mcslre/Controle_chaves/assets/146750051/1337839f-ac4a-4f5b-a6af-b8f6d60ef01a) 
 
+## 2.1 Atores de Casos de Uso
+
 | Ator | Descrição |
 | ------------- | ------------- |
 | Vigilante  | Autoriza a chave |
