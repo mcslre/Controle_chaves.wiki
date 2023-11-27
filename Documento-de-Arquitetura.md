@@ -11,10 +11,10 @@ Este projeto tem como finalidade suprir a necessidade de controle e gerenciament
 | Ator | Descrição |
 | ------------- | ------------- |
 | Vigilante  | Autoriza a chave |
-| Professor |  |
-| Aluno | |
-| Coordenador | |
-| Usuário | |
+| Professor | Irá realizar o pedido da chave e poderá ceder uma autorização para os alunos poderem pegar a chave sob sua responsabilidade |
+| Aluno | Entra no sistema e solicita a chave através de uma permissão |
+| Coordenador | O coordenador cede a autorização da chave juntamente com o cadastro de novas chaves|
+
 
 # Diagrama
 
