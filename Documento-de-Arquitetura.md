@@ -18,11 +18,11 @@ Este projeto tem como finalidade suprir a necessidade de controle e gerenciament
 ## 2.2 Descrições de Casos de Uso
 | Ator | Descrição |
 | ------------- | ------------- |
-| Vigilante  |  |
-| Professor |  |
-| Aluno | |
-| Coordenador | |
-| Usuário | |
+| Vigilante  | Notifica entregas atrasadas e cadastra posse das chaves |
+| Professor | Solicita a chave e autoriza os alunos |
+| Aluno | Requisita autorização |
+| Coordenador | Autoriza a chave para todos |
+
 
 # Diagrama
 
