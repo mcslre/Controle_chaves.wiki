@@ -8,8 +8,6 @@ Este projeto tem como finalidade suprir a necessidade de controle e gerenciament
 
 # 2.1 Atores de casos de uso
 
-# 3.1 Descrição de casos de uso
-
 ## 2.2 Descrições de Casos de Uso
 
 # 3. Visão Lógica
