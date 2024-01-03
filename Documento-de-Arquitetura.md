@@ -37,4 +37,9 @@ Este projeto tem como finalidade suprir a necessidade de controle e gerenciament
 Executar as suas funções no sistema.
 
 ##3.2.1 Cartão CRC
-https://docs.google.com/document/d/1LdgVbwPneZXXht2JGAOjDtys6CHttf-38FFDkZLoiRI/edit?usp=drivesdk
+https://docs.google.com/document/d/1LdgVbwPneZXXht2JGAOjDtys6CHttf-38FFDkZLoiRI/edit?usp=drives
+
+#3.2.2 Lógica das Responsabilidades
+Classe : Posse
+Responsabilidade : cadastrar() - Cadastrar a posse de uma chave para um usuário.
+(O resto está no link acima)
