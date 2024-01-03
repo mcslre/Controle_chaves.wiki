@@ -32,3 +32,8 @@ Este projeto tem como finalidade suprir a necessidade de controle e gerenciament
 # 3. Visão Lógica
 ## 3.1 Classe
 ![image](https://github.com/mcslre/Controle_chaves/assets/146750051/b3a5267d-6fb3-41b3-97a8-bc22cac4ed46)
+
+# 3.2 Colaboração entre as aulas.
+Executar as suas funções no sistema.
+
+3.2.1 Cartão CRC
