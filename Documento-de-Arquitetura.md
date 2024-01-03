@@ -37,4 +37,4 @@ Este projeto tem como finalidade suprir a necessidade de controle e gerenciament
 Executar as suas funções no sistema.
 
 ##3.2.1 Cartão CRC
-![](Screenshot 20240103-124953.png)
+https://docs.google.com/document/d/1LdgVbwPneZXXht2JGAOjDtys6CHttf-38FFDkZLoiRI/edit?usp=drivesdk
