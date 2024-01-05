@@ -24,3 +24,10 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 | Cujo impacto é | atrasar a aula, não ter limpeza dos ambientes, não saber com quem está a chave, trocas de fechadura. |
 | Uma boa solução seria | uma aplicação web/mobile   para cadastro das chaves e dos responsáveis. |
 
+# 3 Descrição da parte interessada e do usuário.
+## 3.1 Resumo da parte interessada.
+| Nome | Descrição | Responsabilidade |
+| ------------- | ------------- | ------------- |
+| Equipe de Desenvolvimento | Aluno do Instituto Federal do Piauí campus Angical (INFO2B) | Desenvolver e Implementar o software.|
+| Equipe de Gestão de Projeto | Aluno do Instituto Federal do Piauí campus Angical (INFO2B) | Gerir o desenvolvimento do produto identificando o problema e apontando caminhos e soluções.|
+| Clientes | Servidores e alunos do IFPI campus Angical. | Disponibilizar informações de como funciona o sistema atual das chaves dos laboratórios. |
