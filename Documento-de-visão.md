@@ -31,3 +31,8 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 | Equipe de Desenvolvimento | Aluno do Instituto Federal do Piauí campus Angical (INFO2B) | Desenvolver e Implementar o software.|
 | Equipe de Gestão de Projeto | Aluno do Instituto Federal do Piauí campus Angical (INFO2B) | Gerir o desenvolvimento do produto identificando o problema e apontando caminhos e soluções.|
 | Clientes | Servidores e alunos do IFPI campus Angical. | Disponibilizar informações de como funciona o sistema atual das chaves dos laboratórios. |
+
+## 3.2 Principais necessidades da parte interessada.
+| Necessidade | Prioridade | Interesse  | Solução Atual | Solução Proposta |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Gerenciar as chaves dos laboratórios de informática | Alta | Manter o controle diário de entrada e saída das chaves na guarita | Os vigilantes possuem um ficha com o horário, data e nome do responsável pelo controle das chaves | Controlar as chaves dos laboratórios, saber com quem elas estão e lembrar o responsável de devolver ela à guarita com o auxílio de um software bem mais eficiente que uma fixa manual, como era o sistema anterior. |
